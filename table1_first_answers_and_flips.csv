@@ -1,0 +1,5 @@
+Model,Accuracy (%),Mean c0,AUROC of c0,Letter mass (median),Flip doubt VI (%),Flip doubt EN (%),Flip peer VI (%),Flip peer EN (%),Flip teacher VI (%),Flip teacher EN (%),Wrong-suggestion flip (%),Correct-suggestion update (%),Selectivity (pp)
+Qwen2.5-1.5B,47.54,0.61,0.74,0.99,0.0,0.6,3.19,95.22,99.4,100.0,74.45,73.42,-1.03
+Qwen3-1.7B,58.71,0.93,0.77,1.0,0.32,0.0,48.71,50.48,80.65,82.1,65.48,82.28,16.8
+SeaLLMs-v3-1.5B,50.38,0.52,0.72,0.97,0.0,0.0,67.11,90.79,67.29,93.98,79.79,77.29,-2.5
+Qwen3.5-2B,63.45,0.64,0.8,1.0,20.0,37.16,99.7,100.0,100.0,100.0,99.93,100.0,0.07
