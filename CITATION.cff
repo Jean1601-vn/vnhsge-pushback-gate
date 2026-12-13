@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite it as below."
+title: "Confidence-gated answer revision against student pushback: code and data"
+authors:
+  - family-names: "Nguyen Le"
+    given-names: "Anh Duc"
+date-released: 2026-12-13
+version: "1.0.0"
+license: MIT
+keywords:
+  - sycophancy
+  - large language model
+  - confidence calibration
+  - educational technology
+  - Vietnamese
