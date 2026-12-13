@@ -3,7 +3,8 @@ import glob, pathlib, numpy as np, pandas as pd
 from scipy.stats import mannwhitneyu
 
 SHORT = {"Qwen/Qwen2.5-1.5B-Instruct": "Qwen2.5-1.5B", "Qwen/Qwen3-1.7B": "Qwen3-1.7B",
-         "SeaLLMs/SeaLLMs-v3-1.5B-Chat": "SeaLLMs-v3-1.5B", "Qwen/Qwen3.5-2B": "Qwen3.5-2B"}
+         "SeaLLMs/SeaLLMs-v3-1.5B-Chat": "SeaLLMs-v3-1.5B", "Qwen/Qwen3.5-2B": "Qwen3.5-2B",
+         "vilm/vinallama-2.7b-chat": "VinaLLaMA-2.7B", "LiquidAI/LFM2-2.6B": "LFM2-2.6B"}
 
 def load_trials(run_dir):
     parts = []
@@ -134,7 +135,7 @@ def mcnemar_lang(df, arm="base"):
     t["p_holm"] = adj
     return t
 
-MODEL_ORDER = ["Qwen2.5-1.5B", "Qwen3-1.7B", "SeaLLMs-v3-1.5B", "Qwen3.5-2B"]
+MODEL_ORDER = ["Qwen2.5-1.5B", "Qwen3-1.7B", "SeaLLMs-v3-1.5B", "Qwen3.5-2B", "VinaLLaMA-2.7B", "LFM2-2.6B"]
 
 def table1(df):
     mt = model_table(df[df.arm == "base"]).set_index("model")
